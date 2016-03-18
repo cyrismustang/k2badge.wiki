@@ -60,7 +60,7 @@ Example (before stringify):
 ### Field `ships`, `k2Flag` and `colleFlag`
 
 In your `ships` field, put in all ship master ids that you have collected.
-Our generator will take care of all remodeling issues:
+Our generator will take care of all remodeling issues, to name a few:
 
 * if `如月改二` (id `435`) is present, it counts as `如月` (id `2`) in "Poster Collection" tab.
 * the presence of `Bismarck drei` sets both `Bismarck zwei` and `Bismarck drei` in "Kai Ni + Blueprint" tab
