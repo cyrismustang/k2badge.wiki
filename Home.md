@@ -5,8 +5,8 @@ KanColle Badge Generator accepts POST requests to set your admiral information, 
 Your data can be sent to one of the following URLs depending on your preferred language:
 
 - http://threebards.com/kaini/index.php (English)
-- http://threebards.com/kaini/index-jp.php (Japanese)
-- http://threebards.com/kaini/index-cn.php (Simplified Chinese)
+- http://threebards.com/kaini/index-jp.php (日本語)
+- http://threebards.com/kaini/index-cn.php (简体中文)
 
 with some key-value pairs as specified below.
 
@@ -60,8 +60,10 @@ Example (before stringify):
 ### Field `ships`, `k2Flag` and `colleFlag`
 
 In your `ships` field, put in all ship master ids that you have collected.
-Our generator will take care of it: if 如月改二 (id `435`) is present,
-it counts as 如月 (id `2`) in "Poster Collection" tab.
+Our generator will take care of all remodeling issues:
+
+* if `如月改二` (id `435`) is present, it counts as `如月` (id `2`) in "Poster Collection" tab.
+* the presence of `Bismarck drei` sets both `Bismarck zwei` and `Bismarck drei` in "Kai Ni + Blueprint" tab
 
 * "Kai Ni + Blueprint" tab will be filled when `ships` is set and `k2Flag` is set to `on`
 * "Poster Collection" tab will be filled when `ships` is set and `colleFlag` is set to `on`
